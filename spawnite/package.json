@@ -1,0 +1,29 @@
+{
+  "name": "rallybench-spawnite",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepareGame": "npm --prefix .. run build && node prepare.mjs",
+    "build": "npm run prepareGame && spawnite build",
+    "release": "npm run prepareGame && spawnite publish"
+  },
+  "dependencies": {
+    "@spawnite/engine": "0.2.5",
+    "@spawnite/schema": "0.2.5",
+    "@spawnite/ui": "0.2.5",
+    "three": "npm:@spawnite/three@0.187.0-spawnite.16"
+  },
+  "devDependencies": {
+    "@spawnite/cli": "0.2.5",
+    "vite": "8.4.5"
+  },
+  "overrides": {
+    "three": "npm:@spawnite/three@0.187.0-spawnite.16"
+  },
+  "spawnite": {
+    "devices": [
+      "desktop"
+    ],
+    "game": "20912741"
+  }
+}
