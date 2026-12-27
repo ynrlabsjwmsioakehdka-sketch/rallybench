@@ -24,6 +24,36 @@
     "devices": [
       "desktop"
     ],
-    "game": "20912741"
+    "game": "20912741",
+    "store": {
+      "name": "Trollvei 84 · RallyBench",
+      "genre": "racing",
+      "tags": [
+        "physics",
+        "simulation",
+        "difficult"
+      ],
+      "age": "13+",
+      "tagline": "Find the grip on 1.5 km of rain-soaked forest road in car 84.",
+      "description": "Brake before the puddles, catch the slide and chase a cleaner run through the autumn forest. Switch between the cockpit and chase camera with C, then watch your run from outside the car.\n\nDrive with WASD or the arrow keys. Space pulls the handbrake. Gamepads are supported. This solo time trial requires a desktop browser with WebGPU. The first load is about 220 MB. Online races and the global leaderboard are unavailable in this edition.\n\nTrollvei 84 by @matthewabides. Adapted for Spawnite from https://github.com/matthewthedude/rallybench. Original images and assets under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).",
+      "capture": {
+        "file": "store/chase.jpg",
+        "alt": "Spray trails the rally car as it speeds along a wet forest road."
+      },
+      "previews": [
+        {
+          "file": "store/cockpit.jpg",
+          "alt": "From the passenger seat, the driver steers past puddles as the wiper sweeps the glass."
+        },
+        {
+          "file": "store/car.jpg",
+          "alt": "The white number 84 rally car with red and blue stripes on a wet bend."
+        },
+        {
+          "file": "store/evening.jpg",
+          "alt": "Low evening light shines through mist behind the rally car."
+        }
+      ]
+    }
   }
 }
